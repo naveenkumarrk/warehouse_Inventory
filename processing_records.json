@@ -1,0 +1,156 @@
+[
+  {
+    "process_id": "d0896c37-25e6-4830-b117-7330ec14f65b",
+    "status": "completed",
+    "files_info": {
+      "msku_sku_file": "msku_to_sku.csv",
+      "main_inventory_file": "main_inventory.csv",
+      "combo_file": "combo_skus.csv",
+      "sales_files": [
+        {
+          "filename": "CSTE_AMAZON.csv",
+          "source": "Amazon"
+        }
+      ],
+      "files_processed": 1
+    },
+    "created_at": "2025-08-02T15:02:24.166153",
+    "updated_at": "2025-08-02T15:02:24.411891",
+    "results": {
+      "updated_inventory": "uploads\\d0896c37-25e6-4830-b117-7330ec14f65b\\updated_inventory.csv",
+      "reduction_log": "uploads\\d0896c37-25e6-4830-b117-7330ec14f65b\\reduction_log.csv",
+      "missing_mappings": "uploads\\d0896c37-25e6-4830-b117-7330ec14f65b\\missing_msku_log.csv"
+    }
+  },
+  {
+    "process_id": "c94f2c84-fd9e-4e3d-bc5d-a4975ba5e80d",
+    "status": "completed",
+    "files_info": {
+      "msku_sku_file": "msku_to_sku.csv",
+      "main_inventory_file": "main_inventory.csv",
+      "combo_file": "combo_skus.csv",
+      "sales_files": [
+        {
+          "filename": "CSTE_AMAZON.csv",
+          "source": "Amazon"
+        },
+        {
+          "filename": "CSTE_MEESHO.csv",
+          "source": "Meesho"
+        }
+      ],
+      "files_processed": 2
+    },
+    "created_at": "2025-08-02T15:05:15.024065",
+    "updated_at": "2025-08-02T15:05:15.239679",
+    "results": {
+      "updated_inventory": "uploads\\c94f2c84-fd9e-4e3d-bc5d-a4975ba5e80d\\updated_inventory.csv",
+      "reduction_log": "uploads\\c94f2c84-fd9e-4e3d-bc5d-a4975ba5e80d\\reduction_log.csv",
+      "missing_mappings": "uploads\\c94f2c84-fd9e-4e3d-bc5d-a4975ba5e80d\\missing_msku_log.csv"
+    }
+  },
+  {
+    "process_id": "87c6f32a-1eb4-419e-9f1e-ea7be4011ed5",
+    "status": "completed",
+    "files_info": {
+      "msku_sku_file": "msku_to_sku.csv",
+      "main_inventory_file": "main_inventory.csv",
+      "combo_file": "combo_skus.csv",
+      "sales_files": [
+        {
+          "filename": "CSTE_AMAZON.csv",
+          "source": "Amazon"
+        }
+      ],
+      "files_processed": 1
+    },
+    "created_at": "2025-08-02T16:48:38.316207",
+    "updated_at": "2025-08-02T16:48:38.550213",
+    "results": {
+      "updated_inventory": "uploads\\87c6f32a-1eb4-419e-9f1e-ea7be4011ed5\\updated_inventory.csv",
+      "reduction_log": "uploads\\87c6f32a-1eb4-419e-9f1e-ea7be4011ed5\\reduction_log.csv",
+      "missing_mappings": "uploads\\87c6f32a-1eb4-419e-9f1e-ea7be4011ed5\\missing_msku_log.csv"
+    }
+  },
+  {
+    "process_id": "5889c3d6-8608-485e-809f-61b7d693aef3",
+    "status": "completed",
+    "files_info": {
+      "msku_sku_file": "msku_to_sku.csv",
+      "main_inventory_file": "main_inventory.csv",
+      "combo_file": "combo_skus.csv",
+      "sales_files": [
+        {
+          "filename": "CSTE_MEESHO.csv",
+          "source": "Meesho"
+        },
+        {
+          "filename": "CSTE_FK.csv",
+          "source": "Flipkart"
+        }
+      ],
+      "files_processed": 2
+    },
+    "created_at": "2025-08-02T20:01:08.516394",
+    "updated_at": "2025-08-02T20:01:09.353560",
+    "results": {
+      "updated_inventory": "uploads\\5889c3d6-8608-485e-809f-61b7d693aef3\\updated_inventory.csv",
+      "reduction_log": "uploads\\5889c3d6-8608-485e-809f-61b7d693aef3\\reduction_log.csv",
+      "missing_mappings": "uploads\\5889c3d6-8608-485e-809f-61b7d693aef3\\missing_msku_log.csv"
+    }
+  },
+  {
+    "process_id": "4f269ee0-0288-4e8f-b9a9-3e67265d68ee",
+    "status": "completed",
+    "files_info": {
+      "msku_sku_file": "msku_to_sku.csv",
+      "main_inventory_file": "main_inventory.csv",
+      "combo_file": "combo_skus.csv",
+      "sales_files": [
+        {
+          "filename": "CSTE_AMAZON.csv",
+          "source": "Amazon"
+        }
+      ],
+      "files_processed": 1
+    },
+    "created_at": "2025-08-02T20:12:26.633966",
+    "updated_at": "2025-08-02T20:12:27.025500",
+    "results": {
+      "updated_inventory": "uploads\\4f269ee0-0288-4e8f-b9a9-3e67265d68ee\\updated_inventory.csv",
+      "reduction_log": "uploads\\4f269ee0-0288-4e8f-b9a9-3e67265d68ee\\reduction_log.csv",
+      "missing_mappings": "uploads\\4f269ee0-0288-4e8f-b9a9-3e67265d68ee\\missing_msku_log.csv"
+    }
+  },
+  {
+    "process_id": "44fe28d2-2327-4838-adc5-66f9b2dfa9dc",
+    "status": "completed",
+    "files_info": {
+      "msku_sku_file": "msku_to_sku.csv",
+      "main_inventory_file": "main_inventory.csv",
+      "combo_file": "combo_skus.csv",
+      "sales_files": [
+        {
+          "filename": "CSTE_MEESHO.csv",
+          "source": "Meesho"
+        },
+        {
+          "filename": "GI_FK.csv",
+          "source": "Flipkart"
+        },
+        {
+          "filename": "CSTE_AMAZON.csv",
+          "source": "Amazon"
+        }
+      ],
+      "files_processed": 3
+    },
+    "created_at": "2025-08-02T20:19:49.588231",
+    "updated_at": "2025-08-02T20:19:50.061758",
+    "results": {
+      "updated_inventory": "uploads\\44fe28d2-2327-4838-adc5-66f9b2dfa9dc\\updated_inventory.csv",
+      "reduction_log": "uploads\\44fe28d2-2327-4838-adc5-66f9b2dfa9dc\\reduction_log.csv",
+      "missing_mappings": "uploads\\44fe28d2-2327-4838-adc5-66f9b2dfa9dc\\missing_msku_log.csv"
+    }
+  }
+]
